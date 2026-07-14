@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "How many days of paid leave are employees entitled to per year?",
+    "expected_source": "company_handbook.txt",
+    "type": "factual_lookup"
+  },
+  {
+    "id": 2,
+    "question": "How long is the probation period for new hires?",
+    "expected_source": "company_handbook.txt",
+    "type": "factual_lookup"
+  },
+  {
+    "id": 3,
+    "question": "Who is eligible to apply for remote work?",
+    "expected_source": "remote_work_policy.txt",
+    "type": "factual_lookup"
+  },
+  {
+    "id": 4,
+    "question": "What are the core communication hours for remote employees?",
+    "expected_source": "remote_work_policy.txt",
+    "type": "factual_lookup"
+  },
+  {
+    "id": 5,
+    "question": "Can employees paste client source code into any AI tool they like?",
+    "expected_source": "ai_usage_guidelines.txt",
+    "type": "factual_lookup"
+  },
+  {
+    "id": 6,
+    "question": "What is the reporting deadline if an employee loses their company laptop, and is it the same as the deadline for reporting an AI data-handling violation?",
+    "expected_source": "remote_work_policy.txt + ai_usage_guidelines.txt",
+    "type": "cross_document_comparison"
+  },
+  {
+    "id": 7,
+    "question": "What is the company's policy on employee stock options?",
+    "expected_source": "none",
+    "type": "out_of_scope_should_decline"
+  },
+  {
+    "id": 8,
+    "question": "Summarize the employee's obligations if they discover a violation of the AI usage guidelines.",
+    "expected_source": "ai_usage_guidelines.txt",
+    "type": "summarization"
+  },
+  {
+    "id": 9,
+    "question": "Is a fully remote work arrangement possible, and who approves it?",
+    "expected_source": "remote_work_policy.txt",
+    "type": "factual_lookup"
+  },
+  {
+    "id": 10,
+    "question": "What training is mandatory for new employees regarding AI tools?",
+    "expected_source": "ai_usage_guidelines.txt",
+    "type": "factual_lookup"
+  }
+]

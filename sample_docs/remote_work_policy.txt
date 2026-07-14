@@ -1,0 +1,24 @@
+Rooman Technologies - Remote Work Policy (Sample)
+
+Eligibility
+Employees who have completed their 6-month probation period are eligible to apply for remote
+work arrangements. Interns and employees currently under probation are not eligible.
+
+Remote Work Days
+Eligible employees may work remotely up to 2 days per week, subject to manager approval and
+team coverage requirements. Fully remote arrangements require Director-level sign-off and are
+evaluated on a case-by-case basis.
+
+Equipment and Security
+The company provides a laptop and VPN access for approved remote workers. Employees must use
+company-issued VPN software for all work-related network access and must not use public Wi-Fi
+without a VPN connection. Loss or theft of company equipment must be reported to IT within 24
+hours.
+
+Communication Expectations
+Remote employees must be available on Slack and email during core hours, defined as 11:00 AM
+to 4:00 PM. Daily standup attendance via video call is mandatory regardless of work location.
+
+Review
+This policy is reviewed annually by HR and may be updated based on business needs. The most
+recent revision was approved in January 2026.

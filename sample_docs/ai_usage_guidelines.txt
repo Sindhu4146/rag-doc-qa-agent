@@ -1,0 +1,24 @@
+Rooman Technologies - Internal AI Usage Guidelines (Sample)
+
+Purpose
+These guidelines govern the use of AI tools (including large language models) by employees for
+work-related tasks, including code generation, documentation, and client communication.
+
+Approved Tools
+Employees may use approved AI tools listed in the internal tools portal. Use of non-approved
+AI tools for tasks involving client data or proprietary source code is prohibited without prior
+written approval from the Information Security team.
+
+Data Handling
+Client data, source code, and internal documents classified as Confidential or above must never
+be pasted into external AI tools unless the tool has been reviewed and approved by Information
+Security. Violations must be reported to the Information Security team within 24 hours of
+discovery.
+
+Output Review
+All AI-generated code or content used in client deliverables must be reviewed by a human before
+submission. Employees remain fully accountable for the accuracy and quality of AI-assisted work.
+
+Training
+New employees receive a mandatory 2-hour AI usage training session during their first month.
+Refresher training is required annually for all employees using AI tools in their daily work.
